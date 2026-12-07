@@ -1,0 +1,100 @@
+destination_id,model_kind,item,item_label,low_usd,typical_usd,high_usd,assumption,source_labels,source_urls,as_of
+us,itemised,agencyFee,Agency fee,25000,32000,45000,false,"Men Having Babies, Surrogacy Costs (SFO 2024) | Circle Surrogacy, published costs | 3 Sisters Surrogacy, fee schedule (2026)",https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf |  | ,2026-10-31
+us,itemised,independentMatching,Independent matching and case management,5000,11000,15000,false,"3 Sisters Surrogacy, fee schedule (2026)",,2026-10-31
+us,itemised,compensationFirstTime,Surrogate base compensation (first-time surrogate),45000,55000,65000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Circle Surrogacy, published costs | SurrogateFirst, surrogacy cost (2026) | ConceiveAbilities, program cost",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf |  |  | ,2026-10-31
+us,itemised,compensationExperienced,Surrogate base compensation (experienced surrogate),55000,62000,75000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,surrogateExpenses,Surrogate allowances and expenses,15000,25000,35000,false,"Men Having Babies, Surrogacy Costs (SFO 2024) | Circle Surrogacy, published costs",https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf | ,2026-10-31
+us,itemised,screening,Surrogate medical and psychological screening,3000,5000,7000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Circle Surrogacy, published costs",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,legal,Legal fees and parentage order,7000,9000,15000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Men Having Babies, Surrogacy Costs (SFO 2024) | SurrogateFirst, surrogacy cost (2026) | Circle Surrogacy, published costs",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf |  | ,2026-10-31
+us,itemised,escrow,Escrow account management,1500,2000,2500,false,"SeedTrust Escrow, fees | Men Having Babies, Surrogacy Costs (SFO 2024)", | https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us,itemised,maternityPolicy,Surrogate maternity insurance,17000,30000,50000,false,"New Life Agency, surrogate maternity plans | Men Having Babies, Surrogacy Costs (SFO 2024)", | https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us,itemised,ownPlanOutOfPocket,"Surrogate maternity insurance (surrogate's own plan, out-of-pocket)",3000,8000,9450,false,"Men Having Babies, Surrogacy Costs (SFO 2024)",https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us,itemised,lifeInsurance,Surrogate life insurance,500,1000,1400,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,ivfCycle,"IVF cycle, medication and embryo testing",22000,30000,45000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | CCRM Fertility, IVF pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,ivfLabFrozenEggs,"IVF cycle, medication and embryo testing (frozen donor eggs)",10000,15000,24000,true,"CCRM Fertility, IVF pricing",,2026-10-31
+us,itemised,eggDonorFresh,Egg donor (fresh cycle),20000,30000,45000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Circle Surrogacy, published costs | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf |  | ,2026-10-31
+us,itemised,eggDonorFrozen,Frozen donor eggs,14500,18900,34000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Donor Egg Bank USA, pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,transfer,Embryo transfers and transfer fees,5000,8000,12000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | CCRM Fertility, IVF pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,rematch,Rematch with a new surrogate,5000,8000,15000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | ConceiveAbilities, program cost",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,multiplesFee,Twin pregnancy fee,5000,7500,10000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,cesareanFee,C-section fee,2500,3000,5000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us,itemised,newbornCare,Newborn hospital care,2000,5000,15000,true,"New Life Agency, surrogate maternity plans | Men Having Babies, Surrogacy Budgeting Guide (2023)", | https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf,2026-10-31
+us,itemised,travel,International travel and stay,8000,15000,25000,true,"Men Having Babies, Surrogacy Budgeting Guide (2023)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf,2026-10-31
+us-ca,itemised,agencyFee,Agency fee,30000,38000,45000,false,"Circle Surrogacy, published costs | SurrogateFirst, surrogacy cost (2026)", | ,2026-10-31
+us-ca,itemised,independentMatching,Independent matching and case management,5000,11000,15000,false,"3 Sisters Surrogacy, fee schedule (2026)",,2026-10-31
+us-ca,itemised,compensationFirstTime,Surrogate base compensation (first-time surrogate),55000,62000,75000,false,"Circle Surrogacy, published costs | SurrogateFirst, surrogacy cost (2026)", | ,2026-10-31
+us-ca,itemised,compensationExperienced,Surrogate base compensation (experienced surrogate),65000,75000,85000,false,"SurrogateFirst, surrogacy cost (2026)",,2026-10-31
+us-ca,itemised,surrogateExpenses,Surrogate allowances and expenses,15000,25000,35000,false,"Men Having Babies, Surrogacy Costs (SFO 2024) | Circle Surrogacy, published costs",https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf | ,2026-10-31
+us-ca,itemised,screening,Surrogate medical and psychological screening,3000,5000,7000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Circle Surrogacy, published costs",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,legal,Legal fees and parentage order,8000,10000,15000,false,"SurrogateFirst, surrogacy cost (2026) | Circle Surrogacy, published costs", | ,2026-10-31
+us-ca,itemised,escrow,Escrow account management,1500,2000,2500,false,"SeedTrust Escrow, fees | Men Having Babies, Surrogacy Costs (SFO 2024)", | https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us-ca,itemised,maternityPolicy,Surrogate maternity insurance,17000,30000,50000,false,"New Life Agency, surrogate maternity plans | Men Having Babies, Surrogacy Costs (SFO 2024)", | https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us-ca,itemised,ownPlanOutOfPocket,"Surrogate maternity insurance (surrogate's own plan, out-of-pocket)",3000,8000,9450,false,"Men Having Babies, Surrogacy Costs (SFO 2024)",https://menhavingbabies.org/cms-data/depot/docs/Surrogacy-Costs-SFO24.pdf,2026-10-31
+us-ca,itemised,lifeInsurance,Surrogate life insurance,500,1000,1400,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,ivfCycle,"IVF cycle, medication and embryo testing",22000,30000,45000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | CCRM Fertility, IVF pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,ivfLabFrozenEggs,"IVF cycle, medication and embryo testing (frozen donor eggs)",10000,15000,24000,true,"CCRM Fertility, IVF pricing",,2026-10-31
+us-ca,itemised,eggDonorFresh,Egg donor (fresh cycle),20000,30000,45000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Circle Surrogacy, published costs | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf |  | ,2026-10-31
+us-ca,itemised,eggDonorFrozen,Frozen donor eggs,14500,18900,34000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | Donor Egg Bank USA, pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,transfer,Embryo transfers and transfer fees,5000,8000,12000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | CCRM Fertility, IVF pricing",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,rematch,Rematch with a new surrogate,5000,8000,15000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | ConceiveAbilities, program cost",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,multiplesFee,Twin pregnancy fee,5000,7500,10000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,cesareanFee,C-section fee,2500,3000,5000,false,"Men Having Babies, Surrogacy Budgeting Guide (2023) | SurrogateFirst, surrogacy cost (2026)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf | ,2026-10-31
+us-ca,itemised,newbornCare,Newborn hospital care,2000,5000,15000,true,"New Life Agency, surrogate maternity plans | Men Having Babies, Surrogacy Budgeting Guide (2023)", | https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf,2026-10-31
+us-ca,itemised,travel,International travel and stay,8000,15000,25000,true,"Men Having Babies, Surrogacy Budgeting Guide (2023)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf,2026-10-31
+mx,package,package,"Program package (surrogate, clinic, local legal)",60000,80000,100000,false,"Sensible Surrogacy, surrogacy costs by country | Surrogacy Insider, country guides (2026)", | ,2026-10-31
+mx,package,eggDonorFresh,Egg donor (fresh cycle),5000,8000,12000,true,,,2026-10-31
+mx,package,transfer,Embryo transfers and transfer fees,3000,4500,6000,true,,,2026-10-31
+mx,package,ivfCycle,"IVF cycle, medication and embryo testing",6000,9000,14000,true,,,2026-10-31
+mx,package,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
+mx,package,legal,Legal fees and parentage order,2000,4000,8000,true,,,2026-10-31
+mx,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
+mx,package,newbornCare,Newborn hospital care,1000,3000,8000,true,,,2026-10-31
+mx,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
+co,package,package,"Program package (surrogate, clinic, local legal)",45000,60000,75000,false,"Sensible Surrogacy, surrogacy costs by country | Global Stork, surrogacy in Colombia (2026)", | ,2026-10-31
+co,package,eggDonorFresh,Egg donor (fresh cycle),4000,6000,10000,true,,,2026-10-31
+co,package,transfer,Embryo transfers and transfer fees,2500,4000,5500,true,,,2026-10-31
+co,package,ivfCycle,"IVF cycle, medication and embryo testing",5000,8000,12000,true,,,2026-10-31
+co,package,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
+co,package,legal,Legal fees and parentage order,2000,4000,8000,true,,,2026-10-31
+co,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
+co,package,newbornCare,Newborn hospital care,1000,3000,8000,true,,,2026-10-31
+co,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
+ar,package,package,"Program package (surrogate, clinic, local legal)",55000,70000,90000,false,"Sensible Surrogacy, surrogacy costs by country | Surrogacy Insider, country guides (2026)", | ,2026-10-31
+ar,package,eggDonorFresh,Egg donor (fresh cycle),4000,6000,10000,true,,,2026-10-31
+ar,package,transfer,Embryo transfers and transfer fees,2500,4000,5500,true,,,2026-10-31
+ar,package,ivfCycle,"IVF cycle, medication and embryo testing",5000,8000,12000,true,,,2026-10-31
+ar,package,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
+ar,package,legal,Legal fees and parentage order,4000,8000,15000,true,,,2026-10-31
+ar,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
+ar,package,newbornCare,Newborn hospital care,1000,3000,8000,true,,,2026-10-31
+ar,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
+ge,package,package,"Program package (surrogate, clinic, local legal)",45000,58000,75000,false,"Sensible Surrogacy, surrogacy costs by country | Surrogacy Insider, country guides (2026)", | ,2026-10-31
+ge,package,eggDonorFresh,Egg donor (fresh cycle),3000,5000,8000,true,,,2026-10-31
+ge,package,transfer,Embryo transfers and transfer fees,2000,3500,5000,true,,,2026-10-31
+ge,package,ivfCycle,"IVF cycle, medication and embryo testing",4000,7000,10000,true,,,2026-10-31
+ge,package,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
+ge,package,legal,Legal fees and parentage order,2000,4000,8000,true,,,2026-10-31
+ge,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
+ge,package,newbornCare,Newborn hospital care,1000,2500,6000,true,,,2026-10-31
+ge,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
+ca,itemised,surrogateExpenses,Surrogate allowances and expenses,18000,25000,35000,false,"surrogacy.ca, cost of surrogacy in Canada",,2026-10-31
+ca,itemised,screening,Surrogate medical and psychological screening,2000,3000,5000,true,,,2026-10-31
+ca,itemised,legal,Legal fees and parentage order,5000,8000,12000,true,,,2026-10-31
+ca,itemised,ivfCycle,"IVF cycle, medication and embryo testing",15000,22000,30000,true,,,2026-10-31
+ca,itemised,ivfLabFrozenEggs,"IVF cycle, medication and embryo testing (frozen donor eggs)",8000,12000,18000,true,,,2026-10-31
+ca,itemised,eggDonorFresh,Egg donor (fresh cycle),10000,15000,25000,true,,,2026-10-31
+ca,itemised,eggDonorFrozen,Frozen donor eggs,14500,18900,34000,false,"Donor Egg Bank USA, pricing",,2026-10-31
+ca,itemised,transfer,Embryo transfers and transfer fees,3000,4500,6000,true,,,2026-10-31
+ca,itemised,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
+ca,itemised,lifeInsurance,Surrogate life insurance,500,1000,1400,true,"Men Having Babies, Surrogacy Budgeting Guide (2023)",https://menhavingbabies.org/cms-data/depot/docs/MHB-Handout-2023-Surrogacy-Budgeting-Guide.pdf,2026-10-31
+ca,itemised,travel,International travel and stay,5000,10000,18000,true,,,2026-10-31
+ca,itemised,newbornCare,Newborn hospital care,0,1000,5000,true,,,2026-10-31
+kg,package,package,"Program package (surrogate, clinic, local legal)",35000,50000,80000,false,"UAmedTOURS, surrogacy in Kyrgyzstan (2026) | TCC Surrogacy Service Centre, Kyrgyzstan guide (2026) | MerryLife, Kyrgyzstan surrogacy cost nodes (2026) | Surrogacy Home, Kyrgyzstan cost breakdown (2025)", |  |  | ,2026-10-31
+kg,package,eggDonorFresh,Egg donor (fresh cycle),4000,5400,8000,false,"UAmedTOURS, surrogacy in Kyrgyzstan (2026) | Surrogacy Home, Kyrgyzstan cost breakdown (2025)", | ,2026-10-31
+kg,package,transfer,Embryo transfers and transfer fees,1200,1800,2500,false,"MerryLife, Kyrgyzstan surrogacy cost nodes (2026) | Surrogacy Home, Kyrgyzstan cost breakdown (2025)", | ,2026-10-31
+kg,package,ivfCycle,"IVF cycle, medication and embryo testing",5000,7500,11000,false,"Surrogacy Home, Kyrgyzstan cost breakdown (2025) | MerryLife, Kyrgyzstan surrogacy cost nodes (2026)", | ,2026-10-31
+kg,package,rematch,Rematch with a new surrogate,2000,4000,7000,true,,,2026-10-31
+kg,package,legal,Legal fees and parentage order,3000,4000,8000,false,"Surrogacy Home, Kyrgyzstan cost breakdown (2025)",,2026-10-31
+kg,package,travel,International travel and stay,4300,7000,12000,false,"Surrogacy Home, Kyrgyzstan cost breakdown (2025) | MerryLife, Kyrgyzstan surrogacy cost nodes (2026)", | ,2026-10-31
+kg,package,newbornCare,Newborn hospital care,300,1000,6000,true,"MerryLife, Kyrgyzstan surrogacy cost nodes (2026)",,2026-10-31
+kg,package,multiplesFee,Twin pregnancy fee,3000,4000,5000,false,"Surrogacy Home, Kyrgyzstan cost breakdown (2025)",,2026-10-31

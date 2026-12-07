@@ -1,0 +1,16 @@
+{
+  "title": "Surrogacy laws and costs by country",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "publication_date": "2026-12-07",
+  "description": "<p>Surrogacy law for 16 destination countries (status, eligibility by family type, access for intended parents from abroad, non-medical sex selection, pending bills, sources), the rules in 15 countries or regions of residence, all 50 US states plus DC, and surrogacy cost data: modelled totals (P50/P90) for 8 destinations, sourced cost inputs, model probabilities and 37 published cost figures. Data as of 31 October 2026. Exported from the non-commercial reference site <a href=\"https://surrogacycost.org/\">SurrogacyCost.org</a>. Not legal advice.</p>",
+  "creators": [{ "name": "SurrogacyCost.org" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["surrogacy", "surrogacy law", "family law", "assisted reproduction", "IVF", "cost"],
+  "language": "eng",
+  "related_identifiers": [
+    { "identifier": "https://surrogacycost.org/", "relation": "isDerivedFrom", "resource_type": "other" },
+    { "identifier": "https://huggingface.co/datasets/surrogacycost/surrogacy-laws-costs", "relation": "isIdenticalTo", "resource_type": "dataset" }
+  ]
+}

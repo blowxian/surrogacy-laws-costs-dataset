@@ -1,0 +1,146 @@
+[
+ {
+  "residence_id": "us",
+  "residence": "United States",
+  "exposure": "none-known",
+  "summary": "No US law penalises intended parents for surrogacy abroad. Check citizenship and passport rules for a child born outside the US.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "uk",
+  "residence": "United Kingdom",
+  "exposure": "recognition-risk",
+  "summary": "Paying a surrogate abroad is not an offence for intended parents, but you still need a UK parental order, and a court must approve any payment beyond expenses.",
+  "source_labels": "Surrogacy Arrangements Act 1985",
+  "source_urls": "https://www.legislation.gov.uk/ukpga/1985/49/section/2",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "ca",
+  "residence": "Canada",
+  "exposure": "intermediary-ban",
+  "summary": "Paying for, or being paid for, arranging a surrogate is an offence in Canada (AHRA s. 6). The rule targets intermediaries; get Canadian legal advice before contracting abroad.",
+  "source_labels": "AHRA s. 6",
+  "source_urls": "https://laws-lois.justice.gc.ca/eng/acts/A-13.4/section-6.html",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "de",
+  "residence": "Germany",
+  "exposure": "intermediary-ban",
+  "summary": "Germany bans arranging and advertising surrogacy (Adoption Placement Act §§ 13c–13d) and bars doctors from performing it (Embryo Protection Act). The woman who gives birth is the legal mother (§ 1591 BGB), so after a birth abroad the intended mother usually has to adopt unless a foreign court decision is recognised.",
+  "source_labels": "Adoptionsvermittlungsgesetz §§ 13c, 13d",
+  "source_urls": "https://www.gesetze-im-internet.de/advermig_1976/",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "fr",
+  "residence": "France",
+  "exposure": "intermediary-ban",
+  "summary": "In France, acting as an intermediary between intended parents and a surrogate is a crime (Penal Code art. 227-12). Recognising parentage after a birth abroad can require a court procedure.",
+  "source_labels": "Code pénal, art. 227-12",
+  "source_urls": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006418043",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "es",
+  "residence": "Spain",
+  "exposure": "recognition-risk",
+  "summary": "Spain treats surrogacy contracts as void and bans commercial promotion of surrogacy (Ley Orgánica 1/2023). Registering the child's parentage can require a court or adoption procedure.",
+  "source_labels": "Ley Orgánica 1/2023",
+  "source_urls": "https://www.boe.es/buscar/doc.php?id=BOE-A-2023-5364",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "it",
+  "residence": "Italy",
+  "exposure": "criminal-abroad",
+  "summary": "Since 3 December 2024 surrogacy is a crime for Italian citizens even when it takes place abroad (Law 169/2024), punishable by 3 months to 2 years in prison and €600,000–1,000,000 in fines.",
+  "source_labels": "Legge 169/2024",
+  "source_urls": "https://www.gazzettaufficiale.it/eli/id/2024/11/18/24G00187/sg",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "au-nsw-qld-act",
+  "residence": "Australia (NSW, QLD or ACT)",
+  "exposure": "criminal-abroad",
+  "summary": "Residents of New South Wales, Queensland and the ACT can commit an offence by entering a commercial surrogacy arrangement anywhere in the world.",
+  "source_labels": "Surrogacy Act 2010 (NSW) s. 11 | Surrogacy Act 2010 (Qld) s. 54",
+  "source_urls": "https://legislation.nsw.gov.au/view/whole/html/inforce/2010-11-16/act-2010-102 | https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2010-002",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "br",
+  "residence": "Brazil",
+  "exposure": "recognition-risk",
+  "summary": "Brazil's Federal Council of Medicine allows surrogacy only without payment, as a rule with a relative of the intended parents (CFM Resolution 2.320/2022). Registering a child born abroad through surrogacy can require a court or registry procedure.",
+  "source_labels": "CFM Resolução 2.320/2022",
+  "source_urls": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2320",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "jp",
+  "residence": "Japan",
+  "exposure": "recognition-risk",
+  "summary": "Japan has no statute on surrogacy; the obstetrics society's guidelines bar its members from performing it. Since a 2007 Supreme Court decision the woman who gives birth is treated as the legal mother, so intended mothers usually need an adoption.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "il",
+  "residence": "Israel",
+  "exposure": "recognition-risk",
+  "summary": "Israel permits surrogacy at home under the Embryo Carrying Agreements Law, with state-committee approval; it was opened to same-sex couples and single men in 2022. After a birth abroad, parenthood is usually established through an Israeli court order, often with a DNA test.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "kr",
+  "residence": "South Korea",
+  "exposure": "recognition-risk",
+  "summary": "South Korea has no specific surrogacy statute. On 24 April 2025 the Supreme Court (case 2022므15371) held surrogacy contracts void under Civil Code art. 103 and the woman who gives birth to be the legal mother; intended parents generally have to adopt.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "cn",
+  "residence": "Mainland China",
+  "exposure": "intermediary-ban",
+  "summary": "Mainland China bars medical institutions from performing surrogacy (2001 Measures) and regulators have fined companies for advertising surrogacy abroad. Documents for a child born abroad can be difficult to obtain; take advice before starting.",
+  "source_labels": "人类辅助生殖技术管理办法（2001）",
+  "source_urls": "https://www.nhc.gov.cn/wjw/c100221/202201/e61040c5c38c4b4696cdb3ee68ee27e1/files/%E4%BA%BA%E7%B1%BB%E8%BE%85%E5%8A%A9%E7%94%9F%E6%AE%96%E6%8A%80%E6%9C%AF%E7%AE%A1%E7%90%86%E5%8A%9E%E6%B3%95.pdf",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "tw",
+  "residence": "Taiwan",
+  "exposure": "intermediary-ban",
+  "summary": "Taiwan's Assisted Reproduction Act does not allow surrogacy, and lawmakers took surrogacy out of the 2026 amendment bill. Promoting surrogacy services in Taiwan has been fined.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "hk",
+  "residence": "Hong Kong",
+  "exposure": "criminal-abroad",
+  "summary": "Hong Kong's Human Reproductive Technology Ordinance (Cap. 561, s. 17) prohibits payments for negotiating surrogacy arrangements, in Hong Kong or elsewhere, and any advertisement relating to surrogacy arrangements.",
+  "source_labels": "Human Reproductive Technology Ordinance (Cap. 561), s. 17",
+  "source_urls": "https://www.elegislation.gov.hk/hk/cap561",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ },
+ {
+  "residence_id": "other",
+  "residence": "Somewhere else",
+  "exposure": "recognition-risk",
+  "summary": "Check how your home country recognises parentage and citizenship for a child born through surrogacy abroad before you start.",
+  "source_labels": "",
+  "source_urls": "",
+  "page_url": "https://surrogacycost.org/where-is-surrogacy-legal"
+ }
+]

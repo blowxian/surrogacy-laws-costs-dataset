@@ -1,0 +1,128 @@
+[
+ {
+  "parameter": "live_birth_per_transfer_own_eggs_under35",
+  "value": 0.466,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_own_eggs_35to37",
+  "value": 0.449,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_own_eggs_38to40",
+  "value": 0.407,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_own_eggs_over40",
+  "value": 0.321,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_donor_fresh",
+  "value": 0.466,
+  "assumption": true,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_donor_frozen_eggs",
+  "value": 0.379,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "live_birth_per_transfer_euploid_embryo",
+  "value": 0.55,
+  "assumption": true,
+  "source_label": "Single-clinic studies of euploid frozen transfers (54–60%)",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_retrieval_own_under35",
+  "value": 3,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_retrieval_own_35to37",
+  "value": 2.5,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_retrieval_own_38to40",
+  "value": 1.5,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_retrieval_own_over40",
+  "value": 0.8,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_retrieval_donor_fresh",
+  "value": 4,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "embryos_per_frozen_donor_egg_lot",
+  "value": 2,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "twin_rate_single_embryo_transfer",
+  "value": 0.03,
+  "assumption": false,
+  "source_label": "SART National Summary Report, 2023",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "twin_rate_double_embryo_transfer",
+  "value": 0.3,
+  "assumption": true,
+  "source_label": "Fertility and Sterility (2017), single vs double euploid transfer",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "rematch_per_journey",
+  "value": 0.1,
+  "assumption": true,
+  "source_label": "",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "cesarean_rate",
+  "value": 0.324,
+  "assumption": false,
+  "source_label": "CDC/NCHS, Births: Final data for 2023 (cesarean rate)",
+  "as_of": "2026-10-31"
+ },
+ {
+  "parameter": "twin_newborn_cost_multiplier",
+  "value": 3,
+  "assumption": true,
+  "source_label": "New Life Agency, surrogate maternity plans",
+  "as_of": "2026-10-31"
+ }
+]

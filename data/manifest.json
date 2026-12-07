@@ -1,0 +1,39 @@
+{
+ "site": "https://surrogacycost.org",
+ "data_as_of": "2026-10-31",
+ "public_costs_as_of": "2026-11-10",
+ "tables": {
+  "laws_by_country": {
+   "rows": 16,
+   "as_of": "2026-10-31"
+  },
+  "laws_by_country_i18n": {
+   "rows": 160,
+   "as_of": "2026-10-31"
+  },
+  "home_country_rules": {
+   "rows": 16,
+   "as_of": "2026-10-31"
+  },
+  "us_state_laws": {
+   "rows": 51,
+   "as_of": "2026-10-31"
+  },
+  "cost_estimates": {
+   "rows": 8,
+   "as_of": "2026-10-31"
+  },
+  "cost_inputs": {
+   "rows": 99,
+   "as_of": "2026-10-31"
+  },
+  "model_probabilities": {
+   "rows": 18,
+   "as_of": "2026-10-31"
+  },
+  "published_costs": {
+   "rows": 37,
+   "as_of": "2026-11-10"
+  }
+ }
+}

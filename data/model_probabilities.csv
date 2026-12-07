@@ -1,0 +1,19 @@
+parameter,value,assumption,source_label,as_of
+live_birth_per_transfer_own_eggs_under35,0.466,false,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_own_eggs_35to37,0.449,false,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_own_eggs_38to40,0.407,false,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_own_eggs_over40,0.321,false,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_donor_fresh,0.466,true,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_donor_frozen_eggs,0.379,false,"SART National Summary Report, 2023",2026-10-31
+live_birth_per_transfer_euploid_embryo,0.55,true,Single-clinic studies of euploid frozen transfers (54–60%),2026-10-31
+embryos_per_retrieval_own_under35,3,true,,2026-10-31
+embryos_per_retrieval_own_35to37,2.5,true,,2026-10-31
+embryos_per_retrieval_own_38to40,1.5,true,,2026-10-31
+embryos_per_retrieval_own_over40,0.8,true,,2026-10-31
+embryos_per_retrieval_donor_fresh,4,true,,2026-10-31
+embryos_per_frozen_donor_egg_lot,2,true,,2026-10-31
+twin_rate_single_embryo_transfer,0.03,false,"SART National Summary Report, 2023",2026-10-31
+twin_rate_double_embryo_transfer,0.3,true,"Fertility and Sterility (2017), single vs double euploid transfer",2026-10-31
+rematch_per_journey,0.1,true,,2026-10-31
+cesarean_rate,0.324,false,"CDC/NCHS, Births: Final data for 2023 (cesarean rate)",2026-10-31
+twin_newborn_cost_multiplier,3,true,"New Life Agency, surrogate maternity plans",2026-10-31
