@@ -9,6 +9,14 @@ authors:
   - name: "SurrogacyCost.org"
     website: "https://surrogacycost.org/"
     email: "contact@surrogacycost.org"
+doi: 10.5281/zenodo.24979581
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24979581
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.24979582
+    description: "Version 1.0.0"
 url: "https://surrogacycost.org/"
 repository: "https://github.com/blowxian/surrogacy-laws-costs-dataset"
 abstract: >-

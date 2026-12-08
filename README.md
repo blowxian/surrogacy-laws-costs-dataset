@@ -48,6 +48,8 @@ configs:
 
 # Surrogacy laws and costs by country
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24979581.svg)](https://doi.org/10.5281/zenodo.24979581)
+
 Who can use gestational surrogacy where, under what rules, and what it costs. This is the dataset
 behind [SurrogacyCost.org](https://surrogacycost.org/), an independent, non-commercial reference
 for intended parents (no ads, no referral fees, no provider links). Every value here is the value
@@ -173,7 +175,7 @@ laws = pd.read_csv("https://raw.githubusercontent.com/blowxian/surrogacy-laws-co
 
 ## Citation
 
-SurrogacyCost.org (2026). *Surrogacy laws and costs by country* (Version 1.0.0) [Data set]. Data as of 31 October 2026. https://surrogacycost.org/ · https://github.com/blowxian/surrogacy-laws-costs-dataset
+SurrogacyCost.org (2026). *Surrogacy laws and costs by country* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24979581 · Data as of 31 October 2026. https://surrogacycost.org/ · https://github.com/blowxian/surrogacy-laws-costs-dataset
 
 ```bibtex
 @misc{surrogacycost_2026_laws_costs,
@@ -181,6 +183,8 @@ SurrogacyCost.org (2026). *Surrogacy laws and costs by country* (Version 1.0.0) 
   title        = {Surrogacy laws and costs by country},
   year         = {2026},
   version      = {1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24979581},
   note         = {Data as of 31 October 2026. CC BY 4.0},
   howpublished = {\url{https://github.com/blowxian/surrogacy-laws-costs-dataset}},
   url          = {https://surrogacycost.org/}
@@ -195,3 +199,4 @@ Corrections: contact@surrogacycost.org or an issue on GitHub.
 - Website: https://surrogacycost.org/
 - GitHub: https://github.com/blowxian/surrogacy-laws-costs-dataset
 - Hugging Face: https://huggingface.co/datasets/surrogacycost/surrogacy-laws-costs
+- Zenodo (DOI, all versions): https://doi.org/10.5281/zenodo.24979581
