@@ -85,11 +85,6 @@ Each table is in `data/` as CSV (UTF-8, comma, header row) and JSON (array of re
 `data/manifest.json` lists row counts and as-of dates.
 
 ```python
-from datasets import load_dataset
-laws = load_dataset("surrogacycost/surrogacy-laws-costs", "laws_by_country", split="train")
-```
-
-```python
 import pandas as pd
 laws = pd.read_csv("https://raw.githubusercontent.com/blowxian/surrogacy-laws-costs-dataset/main/data/laws_by_country.csv")
 ```
@@ -194,4 +189,4 @@ Corrections: contact@surrogacycost.org or an issue on GitHub.
 
 - Website: https://surrogacycost.org/
 - GitHub: https://github.com/blowxian/surrogacy-laws-costs-dataset
-- Hugging Face: https://huggingface.co/datasets/surrogacycost/surrogacy-laws-costs
+- Hugging Face mirror: coming soon
