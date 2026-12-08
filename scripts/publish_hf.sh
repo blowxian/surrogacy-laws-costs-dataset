@@ -18,7 +18,7 @@ api.create_repo(repo, repo_type="dataset", private=False, exist_ok=True)
 info = api.upload_folder(
     repo_id=repo, repo_type="dataset", folder_path=".",
     allow_patterns=["README.md", "LICENSE", "CHANGELOG.md", "CITATION.cff", "data/*"],
-    commit_message="Release v1.0.0 (data as of 2026-10-31)",
+    commit_message=os.environ.get("HF_COMMIT_MSG", "Release v1.0.0 (data as of 2026-10-31)"),
 )
 print("published:", f"https://huggingface.co/datasets/{repo}", "commit:", getattr(info, "oid", info))
 PY
