@@ -3,7 +3,7 @@ message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Surrogacy laws and costs by country"
 version: 1.1.0
-date-released: RELEASE_ISO
+date-released: 2026-12-25
 license: CC-BY-4.0
 authors:
   - name: "SurrogacyCost.org"

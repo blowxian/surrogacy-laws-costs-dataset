@@ -70,7 +70,7 @@ cost model has been withdrawn.
 
 Data as of **31 October 2026** (law rows for Kyrgyzstan, Armenia, Thailand, Hong Kong and Greece
 verified **9 November 2026**; Georgia, Colombia and the law-change record checked **24 December
-2026**; published-cost rows checked **10 November 2026**). Release v1.1.0, RELEASE_DATE.
+2026**; published-cost rows checked **10 November 2026**). Release v1.1.0, 25 December 2026.
 
 > **Not legal advice.** Surrogacy law changes often, sometimes within weeks (Kazakhstan closed to
 > foreigners on 26 July 2026 and Georgia banned surrogacy on 10 December 2026; bills are pending in
@@ -186,7 +186,7 @@ The record is not a complete history of surrogacy law.
 
 - **Law.** Each destination row is a statement about statute text or a court decision on `verified_at`, with its sources. `primary` rows were read in the statute, official gazette or court record; `secondary` rows rely on reliable secondary reporting and are marked as pending primary verification on the site. There is deliberately **no ranking field**: this is a description of eligibility, never a recommendation.
 - **Costs.** Ranges come from published fee schedules, nonprofit budgeting guides (Men Having Babies 2023/2024), SART 2023 national success rates and CDC/NCHS 2023 birth data. Values without a published source are marked `assumption = true`. The method is described in full at [surrogacycost.org/methodology](https://surrogacycost.org/methodology).
-- **Build.** The files are exported by `scripts/export-dataset.ts` in the site's source from the same data modules that render the pages, and were checked row by row against the live site (`/data/*.csv` endpoints and the rendered law, state and cost pages) on RELEASE_DATE.
+- **Build.** The files are exported by `scripts/export-dataset.ts` in the site's source from the same data modules that render the pages, and were checked row by row against the live site (`/data/*.csv` endpoints and the rendered law, state and cost pages) on 25 December 2026.
 
 ## Known limitations
 

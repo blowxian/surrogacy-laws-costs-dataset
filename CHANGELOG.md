@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 — RELEASE_ISO
+## 1.1.0 — 2026-12-25
 
 - New table `law_changes` (17): dated law changes, court rulings, orders, bills and official reports.
 - Georgia: `restricted` → `prohibited` after the ban of 10 December 2026 (Criminal Code amendment read in
