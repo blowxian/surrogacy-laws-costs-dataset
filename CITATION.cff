@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24979582
     description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25631296
+    description: "Version 1.1.0"
 url: "https://surrogacycost.org/"
 repository: "https://github.com/blowxian/surrogacy-laws-costs-dataset"
 abstract: >-
