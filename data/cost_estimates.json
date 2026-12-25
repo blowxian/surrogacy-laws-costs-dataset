@@ -65,19 +65,6 @@
   "as_of": "2026-10-31"
  },
  {
-  "destination_id": "ge",
-  "destination": "Georgia (country)",
-  "model_kind": "package",
-  "scenario": "calculator default answers: own eggs, egg provider under 35; itemised destinations also assume an agency, a first-time surrogate, a surrogate maternity policy and intended parents living in the destination country",
-  "typical_p50_usd": 81000,
-  "plan_for_p90_usd": 97000,
-  "mean_embryo_transfers": 2.1,
-  "share_more_than_one_transfer": 0.54,
-  "simulations": 4000,
-  "page_url": "https://surrogacycost.org/surrogacy-in-georgia-country",
-  "as_of": "2026-10-31"
- },
- {
   "destination_id": "ca",
   "destination": "Canada (expenses only)",
   "model_kind": "itemised",

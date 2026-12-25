@@ -20,11 +20,11 @@
    "as_of": "2026-10-31"
   },
   "cost_estimates": {
-   "rows": 8,
+   "rows": 7,
    "as_of": "2026-10-31"
   },
   "cost_inputs": {
-   "rows": 99,
+   "rows": 90,
    "as_of": "2026-10-31"
   },
   "model_probabilities": {
@@ -34,6 +34,10 @@
   "published_costs": {
    "rows": 37,
    "as_of": "2026-11-10"
+  },
+  "law_changes": {
+   "rows": 17,
+   "as_of": "2026-12-24"
   }
  }
 }

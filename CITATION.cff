@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "Surrogacy laws and costs by country"
-version: 1.0.0
-date-released: 2026-12-07
+version: 1.1.0
+date-released: RELEASE_ISO
 license: CC-BY-4.0
 authors:
   - name: "SurrogacyCost.org"
@@ -23,8 +23,9 @@ abstract: >-
   Surrogacy law for 16 destination countries (status, eligibility by family type, access for
   intended parents from abroad, non-medical sex selection, pending bills, sources), the rules in 15
   countries or regions of residence, all 50 US states plus DC, and surrogacy cost data: modelled
-  totals (P50/P90) for 8 destinations, sourced cost inputs, model probabilities and 37 published
-  cost figures. Data as of 31 October 2026. Exported from the non-commercial reference site
+  totals (P50/P90) for 7 destinations, sourced cost inputs, model probabilities and 37 published
+  cost figures, plus a dated record of 17 law changes and proposals. Data as of 31 October 2026,
+  law changes to 24 December 2026. Exported from the non-commercial reference site
   SurrogacyCost.org. Not legal advice.
 keywords:
   - surrogacy

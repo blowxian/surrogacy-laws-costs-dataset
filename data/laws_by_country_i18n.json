@@ -22,8 +22,8 @@
   "language": "en",
   "country": "Colombia",
   "status_label": "No specific law",
-  "summary": "No statute. The Constitutional Court has repeatedly urged Congress to legislate (most recently T-127/2024). Surrogacy is practised, including for foreigners, but two 2026 bills (PL 052/2026, PL 215/2026) would ban paid surrogacy and commercial intermediation.",
-  "verified_at": "2026-10-31",
+  "summary": "No statute. The Constitutional Court has repeatedly urged Congress to legislate (most recently T-127/2024). Surrogacy is practised, including for foreigners, but a bill to ban and penalise it passed the first of four debates on 18 November 2026.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/where-is-surrogacy-legal#dest=co"
  },
  {
@@ -39,9 +39,9 @@
   "country_id": "ge",
   "language": "en",
   "country": "Georgia (country)",
-  "status_label": "Restricted",
-  "summary": "Permitted for different-sex couples under art. 143 of the Law on Health Care; same-sex couples and single people are excluded. Bills to close surrogacy to foreigners were announced in 2023 and 2024 but have not become law. Based on legal-practice sources; not yet checked against the parliamentary record.",
-  "verified_at": "2026-10-31",
+  "status_label": "Prohibited",
+  "summary": "Banned. On 10 December 2026 parliament adopted a total ban on surrogacy, paid and unpaid, for citizens and foreigners; it was reported signed and in force the same day. Under agreements made earlier, an embryo can be transferred until 1 June 2027 and the child registered until 1 April 2028. Organising or facilitating surrogacy is punishable by three to six years in prison. Based on press reports of the law.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/where-is-surrogacy-legal#dest=ge"
  },
  {
@@ -76,7 +76,7 @@
   "language": "en",
   "country": "Ukraine",
   "status_label": "Restricted",
-  "summary": "Permitted for married different-sex couples with a medical reason, under art. 123 of the Family Code. Russia's full-scale invasion makes travel and continuity of care a serious risk. Pending primary-source check. Bills 15506 and 15507 (registered August 2026, awaiting first reading) would limit surrogacy to Ukrainian citizens with three years' residence.",
+  "summary": "Permitted for married different-sex couples with a medical reason, under art. 123 of the Family Code. Russia's full-scale invasion makes travel and continuity of care a serious risk. Pending primary-source check. Bills 15506 and 15507 (registered August 2026, awaiting first reading) would limit surrogacy to Ukrainian citizens with three years' residence. Bills 16258 and 16259 (registered 1 December 2026) would require at least one spouse to be a Ukrainian citizen.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/where-is-surrogacy-legal#dest=ua"
  },
@@ -166,8 +166,8 @@
   "language": "de",
   "country": "Kolumbien",
   "status_label": "Kein spezielles Gesetz",
-  "summary": "Kein Gesetz. Das Verfassungsgericht hat den Kongress wiederholt aufgefordert, eine Regelung zu schaffen (zuletzt T-127/2024). Leihmutterschaft wird praktiziert, auch für Ausländer, doch zwei Gesetzentwürfe aus dem Jahr 2026 (PL 052/2026, PL 215/2026) würden bezahlte Leihmutterschaft und gewerbliche Vermittlung verbieten.",
-  "verified_at": "2026-10-31",
+  "summary": "Kein Gesetz. Das Verfassungsgericht hat den Kongress wiederholt aufgefordert, eine Regelung zu schaffen (zuletzt T-127/2024). Leihmutterschaft wird praktiziert, auch für Ausländer, doch ein Gesetzentwurf, der sie verbieten und bestrafen würde, hat am 18. November 2026 die erste von vier Beratungen passiert.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/de/leihmutterschaft-wo-erlaubt#dest=co"
  },
  {
@@ -183,9 +183,9 @@
   "country_id": "ge",
   "language": "de",
   "country": "Georgien (Staat)",
-  "status_label": "Eingeschränkt",
-  "summary": "Für verschiedengeschlechtliche Paare nach Art. 143 des Gesetzes über das Gesundheitswesen erlaubt; gleichgeschlechtliche Paare und Alleinstehende sind ausgeschlossen. Gesetzesvorhaben, Leihmutterschaft für Ausländer zu schließen, wurden 2023 und 2024 angekündigt, sind aber nicht Gesetz geworden. Beruht auf Quellen aus der Rechtspraxis; noch nicht mit den Parlamentsunterlagen abgeglichen.",
-  "verified_at": "2026-10-31",
+  "status_label": "Verboten",
+  "summary": "Verboten. Am 10. Dezember 2026 beschloss das Parlament ein vollständiges Verbot der Leihmutterschaft, bezahlt wie unbezahlt, für Staatsangehörige und Ausländer; Berichten zufolge wurde es am selben Tag unterzeichnet und trat in Kraft. Bei früher geschlossenen Verträgen ist ein Embryotransfer bis zum 1. Juni 2027 möglich, die Registrierung des Kindes bis zum 1. April 2028. Wer Leihmutterschaft organisiert oder vermittelt, dem drohen drei bis sechs Jahre Haft. Grundlage sind Presseberichte über das Gesetz.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/de/leihmutterschaft-wo-erlaubt#dest=ge"
  },
  {
@@ -220,7 +220,7 @@
   "language": "de",
   "country": "Ukraine",
   "status_label": "Eingeschränkt",
-  "summary": "Für verheiratete verschiedengeschlechtliche Paare mit medizinischer Indikation nach Art. 123 des Familiengesetzbuchs erlaubt. Russlands umfassende Invasion macht Reisen und die Kontinuität der Versorgung zu einem ernsten Risiko. Prüfung anhand der Primärquellen ausstehend. Die Gesetzentwürfe 15506 und 15507 (registriert im August 2026, erste Lesung ausstehend) würden Leihmutterschaft auf ukrainische Staatsangehörige mit drei Jahren Wohnsitz beschränken.",
+  "summary": "Für verheiratete verschiedengeschlechtliche Paare mit medizinischer Indikation nach Art. 123 des Familiengesetzbuchs erlaubt. Russlands umfassende Invasion macht Reisen und die Kontinuität der Versorgung zu einem ernsten Risiko. Prüfung anhand der Primärquellen ausstehend. Die Gesetzentwürfe 15506 und 15507 (registriert im August 2026, erste Lesung ausstehend) würden Leihmutterschaft auf ukrainische Staatsangehörige mit drei Jahren Wohnsitz beschränken. Die Entwürfe 16258 und 16259 (registriert am 1. Dezember 2026) würden verlangen, dass mindestens ein Ehepartner die ukrainische Staatsangehörigkeit hat.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/de/leihmutterschaft-wo-erlaubt#dest=ua"
  },
@@ -310,8 +310,8 @@
   "language": "fr",
   "country": "Colombie",
   "status_label": "Aucune loi spécifique",
-  "summary": "Aucune loi. La Cour constitutionnelle a demandé à plusieurs reprises au Congrès de légiférer (en dernier lieu T-127/2024). La GPA est pratiquée, y compris pour les étrangers, mais deux propositions de loi de 2026 (PL 052/2026, PL 215/2026) interdiraient la GPA rémunérée et l'intermédiation commerciale.",
-  "verified_at": "2026-10-31",
+  "summary": "Aucune loi. La Cour constitutionnelle a demandé à plusieurs reprises au Congrès de légiférer (en dernier lieu T-127/2024). La GPA est pratiquée, y compris pour les étrangers, mais une proposition de loi visant à l'interdire et à la sanctionner a franchi le premier de quatre débats le 18 novembre 2026.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/fr/gpa-pays-autorises#dest=co"
  },
  {
@@ -327,9 +327,9 @@
   "country_id": "ge",
   "language": "fr",
   "country": "Géorgie (pays)",
-  "status_label": "Restreinte",
-  "summary": "Autorisée pour les couples de sexe différent en vertu de l'art. 143 de la loi sur les soins de santé ; les couples de même sexe et les personnes seules en sont exclus. Des projets de loi visant à fermer la GPA aux étrangers ont été annoncés en 2023 et en 2024, mais n'ont pas été adoptés. Fondé sur des sources de la pratique juridique ; pas encore vérifié dans les documents parlementaires.",
-  "verified_at": "2026-10-31",
+  "status_label": "Interdite",
+  "summary": "Interdite. Le 10 décembre 2026, le Parlement a adopté une interdiction totale de la GPA, rémunérée ou non, pour les citoyens comme pour les étrangers ; selon la presse, le texte a été signé et est entré en vigueur le jour même. Pour les conventions conclues avant, un transfert d'embryon reste possible jusqu'au 1er juin 2027 et l'enregistrement de l'enfant jusqu'au 1er avril 2028. Organiser ou faciliter une GPA est puni de trois à six ans de prison. Fondé sur des articles de presse.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/fr/gpa-pays-autorises#dest=ge"
  },
  {
@@ -364,7 +364,7 @@
   "language": "fr",
   "country": "Ukraine",
   "status_label": "Restreinte",
-  "summary": "Autorisée pour les couples mariés de sexe différent ayant une indication médicale, en vertu de l'art. 123 du Code de la famille. L'invasion à grande échelle menée par la Russie fait des déplacements et de la continuité des soins un risque sérieux. Vérification sur les sources primaires en attente. Les projets de loi 15506 et 15507 (enregistrés en août 2026, en attente de première lecture) réserveraient la GPA aux citoyens ukrainiens résidant depuis trois ans.",
+  "summary": "Autorisée pour les couples mariés de sexe différent ayant une indication médicale, en vertu de l'art. 123 du Code de la famille. L'invasion à grande échelle menée par la Russie fait des déplacements et de la continuité des soins un risque sérieux. Vérification sur les sources primaires en attente. Les projets de loi 15506 et 15507 (enregistrés en août 2026, en attente de première lecture) réserveraient la GPA aux citoyens ukrainiens résidant depuis trois ans. Les projets 16258 et 16259 (enregistrés le 1er décembre 2026) exigeraient qu'au moins un des époux soit de nationalité ukrainienne.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/fr/gpa-pays-autorises#dest=ua"
  },
@@ -454,8 +454,8 @@
   "language": "es",
   "country": "Colombia",
   "status_label": "Sin ley específica",
-  "summary": "No hay ley. La Corte Constitucional ha instado reiteradamente al Congreso a legislar (la última vez en la T-127/2024). La gestación subrogada se practica, también para extranjeros, pero dos proyectos de ley de 2026 (PL 052/2026, PL 215/2026) prohibirían la gestación subrogada remunerada y la intermediación comercial.",
-  "verified_at": "2026-10-31",
+  "summary": "No hay ley. La Corte Constitucional ha instado reiteradamente al Congreso a legislar (la última vez en la T-127/2024). La gestación subrogada se practica, también para extranjeros, pero un proyecto para prohibirla y penalizarla superó el 18 de noviembre de 2026 el primero de cuatro debates.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/es/paises-donde-es-legal-la-gestacion-subrogada#dest=co"
  },
  {
@@ -471,9 +471,9 @@
   "country_id": "ge",
   "language": "es",
   "country": "Georgia (país)",
-  "status_label": "Restringida",
-  "summary": "Permitida para parejas de distinto sexo según el art. 143 de la Ley de Atención Sanitaria; las parejas del mismo sexo y las personas solas quedan excluidas. En 2023 y 2024 se anunciaron proyectos para cerrar la gestación subrogada a extranjeros, pero no se han convertido en ley. Basado en fuentes de la práctica jurídica; aún no contrastado con los registros parlamentarios.",
-  "verified_at": "2026-10-31",
+  "status_label": "Prohibida",
+  "summary": "Prohibida. El 10 de diciembre de 2026 el Parlamento aprobó una prohibición total de la gestación subrogada, remunerada o no, para nacionales y extranjeros; según la prensa, se firmó y entró en vigor el mismo día. Con acuerdos anteriores se permite la transferencia de embriones hasta el 1 de junio de 2027 y la inscripción del menor hasta el 1 de abril de 2028. Organizarla o facilitarla se castiga con tres a seis años de prisión. Basado en información de prensa sobre la ley.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/es/paises-donde-es-legal-la-gestacion-subrogada#dest=ge"
  },
  {
@@ -508,7 +508,7 @@
   "language": "es",
   "country": "Ucrania",
   "status_label": "Restringida",
-  "summary": "Permitida para parejas casadas de distinto sexo con una indicación médica, según el art. 123 del Código de Familia. La invasión a gran escala de Rusia convierte los viajes y la continuidad de la atención en un riesgo serio. Pendiente de verificación en fuentes primarias. Los proyectos de ley 15506 y 15507 (registrados en agosto de 2026, pendientes de primera lectura) limitarían la gestación subrogada a ciudadanos ucranianos con tres años de residencia.",
+  "summary": "Permitida para parejas casadas de distinto sexo con una indicación médica, según el art. 123 del Código de Familia. La invasión a gran escala de Rusia convierte los viajes y la continuidad de la atención en un riesgo serio. Pendiente de verificación en fuentes primarias. Los proyectos de ley 15506 y 15507 (registrados en agosto de 2026, pendientes de primera lectura) limitarían la gestación subrogada a ciudadanos ucranianos con tres años de residencia. Los proyectos 16258 y 16259 (registrados el 1 de diciembre de 2026) exigirían que al menos uno de los cónyuges tenga la ciudadanía ucraniana.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/es/paises-donde-es-legal-la-gestacion-subrogada#dest=ua"
  },
@@ -598,8 +598,8 @@
   "language": "pt",
   "country": "Colômbia",
   "status_label": "Sem lei específica",
-  "summary": "Não há lei. A Corte Constitucional tem pedido repetidamente ao Congresso que legisle (a mais recente na T-127/2024). A prática existe, inclusive para estrangeiros, mas dois projetos de 2026 (PL 052/2026, PL 215/2026) proibiriam a gestação de substituição remunerada e a intermediação comercial.",
-  "verified_at": "2026-10-31",
+  "summary": "Não há lei. A Corte Constitucional tem pedido repetidamente ao Congresso que legisle (a mais recente na T-127/2024). A prática existe, inclusive para estrangeiros, mas um projeto que a proíbe e pune passou no primeiro de quatro debates em 18 de novembro de 2026.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/pt/onde-barriga-de-aluguel-e-permitida#dest=co"
  },
  {
@@ -615,9 +615,9 @@
   "country_id": "ge",
   "language": "pt",
   "country": "Geórgia (país)",
-  "status_label": "Restrita",
-  "summary": "Permitida para casais de sexos diferentes pelo art. 143 da Lei de Saúde; casais do mesmo sexo e pessoas solteiras são excluídos. Projetos para fechar a gestação de substituição a estrangeiros foram anunciados em 2023 e 2024, mas não viraram lei. Baseado em fontes da prática jurídica; ainda não conferido no registro parlamentar.",
-  "verified_at": "2026-10-31",
+  "status_label": "Proibida",
+  "summary": "Proibida. Em 10 de dezembro de 2026 o Parlamento aprovou a proibição total da barriga de aluguel, paga ou não, para cidadãos e estrangeiros; segundo a imprensa, a lei foi assinada e entrou em vigor no mesmo dia. Em contratos anteriores, a transferência de embriões é permitida até 1º de junho de 2027 e o registro da criança até 1º de abril de 2028. Organizar ou facilitar a prática é punido com três a seis anos de prisão. Baseado em notícias sobre a lei.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/pt/onde-barriga-de-aluguel-e-permitida#dest=ge"
  },
  {
@@ -652,7 +652,7 @@
   "language": "pt",
   "country": "Ucrânia",
   "status_label": "Restrita",
-  "summary": "Permitida para casais casados de sexos diferentes com indicação médica, pelo art. 123 do Código de Família. A invasão em larga escala pela Rússia torna a viagem e a continuidade dos cuidados um risco sério. Verificação na fonte primária pendente. Os projetos de lei 15506 e 15507 (registrados em agosto de 2026, aguardando primeira leitura) limitariam a barriga de aluguel a cidadãos ucranianos com três anos de residência.",
+  "summary": "Permitida para casais casados de sexos diferentes com indicação médica, pelo art. 123 do Código de Família. A invasão em larga escala pela Rússia torna a viagem e a continuidade dos cuidados um risco sério. Verificação na fonte primária pendente. Os projetos de lei 15506 e 15507 (registrados em agosto de 2026, aguardando primeira leitura) limitariam a barriga de aluguel a cidadãos ucranianos com três anos de residência. Os projetos 16258 e 16259 (registrados em 1º de dezembro de 2026) exigiriam que ao menos um dos cônjuges tenha cidadania ucraniana.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/pt/onde-barriga-de-aluguel-e-permitida#dest=ua"
  },
@@ -742,8 +742,8 @@
   "language": "ja",
   "country": "コロンビア",
   "status_label": "専用の法律なし",
-  "summary": "専用の法律はありません。憲法裁判所は国会に立法を繰り返し求めています（直近はT-127/2024）。外国人を含めて代理出産は行われていますが、2026年に提出された2つの法案（PL 052/2026、PL 215/2026）は、有償の代理出産と商業的な仲介を禁止する内容です。",
-  "verified_at": "2026-10-31",
+  "summary": "専用の法律はありません。憲法裁判所は国会に立法を繰り返し求めています（直近はT-127/2024）。外国人を含めて代理出産は行われていますが、これを禁止し処罰する法案が2026年11月18日に4回の審議のうち最初の審議を通過しました。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/ja/dairishussan-kaigai#dest=co"
  },
  {
@@ -759,9 +759,9 @@
   "country_id": "ge",
   "language": "ja",
   "country": "ジョージア（国）",
-  "status_label": "制限あり",
-  "summary": "保健医療法第143条により異性のカップルには認められており、同性カップルと独身者は対象外です。外国人の利用を禁止する法案が2023年と2024年に公表されましたが、法律にはなっていません。法律実務の情報源に基づく内容で、議会の記録との照合はまだ行っていません。",
-  "verified_at": "2026-10-31",
+  "status_label": "禁止",
+  "summary": "禁止されています。2026年12月10日、議会は有償・無償を問わず、自国民にも外国人にも代理出産を全面的に禁止する法律を可決しました。報道によれば同日に署名され、施行されました。それ以前の契約については、胚移植は2027年6月1日まで、子の登録は2028年4月1日まで認められます。代理出産の手配やあっせんには3〜6年の拘禁刑が科されます。法律に関する報道に基づく内容です。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/ja/dairishussan-kaigai#dest=ge"
  },
  {
@@ -796,7 +796,7 @@
   "language": "ja",
   "country": "ウクライナ",
   "status_label": "制限あり",
-  "summary": "家族法典第123条により、医学的理由のある法律婚の男女に認められています。ロシアによる全面侵攻のため、渡航と医療の継続には重大なリスクがあります。一次資料での確認待ちです。2026年8月に登録された法案15506号・15507号（第一読会待ち）は、代理出産を3年以上居住するウクライナ国民に限定する内容です。",
+  "summary": "家族法典第123条により、医学的理由のある法律婚の男女に認められています。ロシアによる全面侵攻のため、渡航と医療の継続には重大なリスクがあります。一次資料での確認待ちです。2026年8月に登録された法案15506号・15507号（第一読会待ち）は、代理出産を3年以上居住するウクライナ国民に限定する内容です。2026年12月1日に登録された法案16258号・16259号は、夫婦の少なくとも一方がウクライナ国民であることを求める内容です。",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/ja/dairishussan-kaigai#dest=ua"
  },
@@ -886,8 +886,8 @@
   "language": "he",
   "country": "קולומביה",
   "status_label": "אין חוק ייעודי",
-  "summary": "אין חוק. בית המשפט החוקתי קרא שוב ושוב לקונגרס לחוקק (לאחרונה ב־T-127/2024). פונדקאות נהוגה בפועל, גם לזרים, אבל שתי הצעות חוק מ־2026 (PL 052/2026, PL 215/2026) יאסרו פונדקאות בתשלום ותיווך מסחרי.",
-  "verified_at": "2026-10-31",
+  "summary": "אין חוק. בית המשפט החוקתי קרא שוב ושוב לקונגרס לחוקק (לאחרונה ב־T-127/2024). פונדקאות נהוגה בפועל, גם לזרים, אבל הצעת חוק שתאסור אותה ותעניש עליה עברה ב־18 בנובמבר 2026 את הדיון הראשון מתוך ארבעה.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/he/pundakaut-be-chul#dest=co"
  },
  {
@@ -903,9 +903,9 @@
   "country_id": "ge",
   "language": "he",
   "country": "גאורגיה (המדינה)",
-  "status_label": "מוגבל",
-  "summary": "מותרת לזוגות של גבר ואישה לפי סעיף 143 לחוק שירותי הבריאות; זוגות בני אותו מין ויחידים אינם זכאים. הצעות חוק לסגירת הפונדקאות בפני זרים הוכרזו ב־2023 וב־2024, אך לא הפכו לחוק. מבוסס על מקורות מעולם הפרקטיקה המשפטית; טרם נבדק מול הרשומות הפרלמנטריות.",
-  "verified_at": "2026-10-31",
+  "status_label": "אסור",
+  "summary": "אסורה. ב־10 בדצמבר 2026 אישר הפרלמנט איסור מוחלט על פונדקאות, בתשלום ובלי תשלום, לאזרחים ולזרים; לפי הדיווחים החוק נחתם ונכנס לתוקף באותו יום. בהסכמים שנחתמו קודם לכן מותר להחזיר עוברים עד 1 ביוני 2027 ולרשום את הילד עד 1 באפריל 2028. ארגון פונדקאות או סיוע לה: שלוש עד שש שנות מאסר. מבוסס על דיווחים בעיתונות על החוק.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/he/pundakaut-be-chul#dest=ge"
  },
  {
@@ -940,7 +940,7 @@
   "language": "he",
   "country": "אוקראינה",
   "status_label": "מוגבל",
-  "summary": "מותרת לזוגות נשואים של גבר ואישה עם סיבה רפואית, לפי סעיף 123 לקוד המשפחה. הפלישה הרוסית בהיקף מלא הופכת את הנסיעות ואת רציפות הטיפול לסיכון ממשי. ממתין לבדיקה מול מקור ראשוני. הצעות החוק 15506 ו־15507 (נרשמו באוגוסט 2026, ממתינות לקריאה ראשונה) יגבילו פונדקאות לאזרחי אוקראינה שמתגוררים בה שלוש שנים.",
+  "summary": "מותרת לזוגות נשואים של גבר ואישה עם סיבה רפואית, לפי סעיף 123 לקוד המשפחה. הפלישה הרוסית בהיקף מלא הופכת את הנסיעות ואת רציפות הטיפול לסיכון ממשי. ממתין לבדיקה מול מקור ראשוני. הצעות החוק 15506 ו־15507 (נרשמו באוגוסט 2026, ממתינות לקריאה ראשונה) יגבילו פונדקאות לאזרחי אוקראינה שמתגוררים בה שלוש שנים. הצעות החוק 16258 ו־16259 (נרשמו ב־1 בדצמבר 2026) ידרשו שלפחות אחד מבני הזוג יהיה אזרח אוקראינה.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/he/pundakaut-be-chul#dest=ua"
  },
@@ -1030,8 +1030,8 @@
   "language": "ko",
   "country": "콜롬비아",
   "status_label": "관련 법률 없음",
-  "summary": "법률이 없습니다. 헌법재판소는 의회에 입법을 거듭 촉구했습니다(가장 최근은 T-127/2024). 외국인을 포함해 대리출산이 이루어지고 있지만, 2026년 두 법안(PL 052/2026, PL 215/2026)은 유상 대리출산과 상업적 알선을 금지하려 합니다.",
-  "verified_at": "2026-10-31",
+  "summary": "법률이 없습니다. 헌법재판소는 의회에 입법을 거듭 촉구했습니다(가장 최근은 T-127/2024). 외국인을 포함해 대리출산이 이루어지고 있지만, 이를 금지하고 처벌하는 법안이 2026년 11월 18일 네 차례 심의 중 첫 심의를 통과했습니다.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/ko/daerimo-heoyong-gukga#dest=co"
  },
  {
@@ -1047,9 +1047,9 @@
   "country_id": "ge",
   "language": "ko",
   "country": "조지아(국가)",
-  "status_label": "제한적 허용",
-  "summary": "보건의료법 제143조에 따라 이성 커플에게 허용되며, 동성 커플과 독신자는 제외됩니다. 외국인에게 대리출산을 금지하는 법안이 2023년과 2024년에 발표되었으나 법률이 되지는 않았습니다. 법률 실무 자료에 근거한 내용이며, 아직 의회 기록과 대조하지 않았습니다.",
-  "verified_at": "2026-10-31",
+  "status_label": "금지",
+  "summary": "금지되었습니다. 2026년 12월 10일 의회가 유상·무상을 가리지 않고 내국인과 외국인 모두에게 대리출산을 전면 금지하는 법을 통과시켰고, 보도에 따르면 같은 날 서명되어 시행되었습니다. 그 전에 맺은 계약은 2027년 6월 1일까지 배아 이식이, 2028년 4월 1일까지 아이의 등록이 허용됩니다. 대리출산을 주선하거나 도우면 3~6년의 징역형에 처해집니다. 법에 관한 언론 보도에 근거한 내용입니다.",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/ko/daerimo-heoyong-gukga#dest=ge"
  },
  {
@@ -1084,7 +1084,7 @@
   "language": "ko",
   "country": "우크라이나",
   "status_label": "제한적 허용",
-  "summary": "가족법 제123조에 따라 의학적 사유가 있는 혼인한 이성 부부에게 허용됩니다. 러시아의 전면 침공으로 이동과 진료의 연속성에 심각한 위험이 있습니다. 1차 출처 확인 대기 중입니다. 2026년 8월 등록된 법안 15506호·15507호(1독회 대기)는 대리모를 3년 이상 거주한 우크라이나 국민으로 제한하는 내용입니다.",
+  "summary": "가족법 제123조에 따라 의학적 사유가 있는 혼인한 이성 부부에게 허용됩니다. 러시아의 전면 침공으로 이동과 진료의 연속성에 심각한 위험이 있습니다. 1차 출처 확인 대기 중입니다. 2026년 8월 등록된 법안 15506호·15507호(1독회 대기)는 대리모를 3년 이상 거주한 우크라이나 국민으로 제한하는 내용입니다. 2026년 12월 1일 등록된 법안 16258호·16259호는 부부 중 적어도 한 명이 우크라이나 국민일 것을 요구합니다.",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/ko/daerimo-heoyong-gukga#dest=ua"
  },
@@ -1174,8 +1174,8 @@
   "language": "zh",
   "country": "哥伦比亚",
   "status_label": "无专门法律",
-  "summary": "没有专门法律。宪法法院多次敦促国会立法（最近一次为 T-127/2024）。代孕在实践中存在，也包括外国人，但 2026 年的两项法案（PL 052/2026、PL 215/2026）拟禁止有偿代孕和商业中介。",
-  "verified_at": "2026-10-31",
+  "summary": "没有专门法律。宪法法院多次敦促国会立法（最近一次为 T-127/2024）。代孕在实践中存在，也包括外国人，但一项禁止并处罚代孕的法案已于 2026 年 11 月 18 日通过四轮审议中的第一轮。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/zh/daiyun-hefa-guojia#dest=co"
  },
  {
@@ -1191,9 +1191,9 @@
   "country_id": "ge",
   "language": "zh",
   "country": "格鲁吉亚（国家）",
-  "status_label": "有限制",
-  "summary": "依据《卫生保健法》第 143 条，允许异性伴侣进行代孕；同性伴侣和单身人士被排除在外。2023 年和 2024 年曾宣布禁止外国人代孕的法案，但均未成为法律。以上依据法律实务来源，尚未与议会记录核对。",
-  "verified_at": "2026-10-31",
+  "status_label": "禁止",
+  "summary": "已禁止。2026 年 12 月 10 日，议会通过法律全面禁止代孕，不论有偿无偿，也不论本国人或外国人；据报道，该法当天签署并生效。此前签订的协议可在 2027 年 6 月 1 日前移植胚胎，孩子可在 2028 年 4 月 1 日前登记。组织或协助代孕可判 3 至 6 年监禁。依据为有关该法的新闻报道。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/zh/daiyun-hefa-guojia#dest=ge"
  },
  {
@@ -1228,7 +1228,7 @@
   "language": "zh",
   "country": "乌克兰",
   "status_label": "有限制",
-  "summary": "依据《家庭法典》第 123 条，允许有医学原因的已婚异性夫妇代孕。俄罗斯的全面入侵使出行和医疗连续性面临严重风险。待一手来源核实。2026 年 8 月登记的第 15506、15507 号法案（等待一读）拟把代孕限定为居住满三年的乌克兰公民。",
+  "summary": "依据《家庭法典》第 123 条，允许有医学原因的已婚异性夫妇代孕。俄罗斯的全面入侵使出行和医疗连续性面临严重风险。待一手来源核实。2026 年 8 月登记的第 15506、15507 号法案（等待一读）拟把代孕限定为居住满三年的乌克兰公民。2026 年 12 月 1 日登记的第 16258、16259 号法案拟要求夫妻至少一方是乌克兰公民。",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/zh/daiyun-hefa-guojia#dest=ua"
  },
@@ -1318,8 +1318,8 @@
   "language": "zh-hant",
   "country": "哥倫比亞",
   "status_label": "無專門法律",
-  "summary": "沒有成文法。憲法法院多次敦促國會立法（最近一次為 T-127/2024）。代孕在實務上存在，外國人亦可參與，但 2026 年的兩項法案（PL 052/2026、PL 215/2026）將禁止有償代孕與商業居間。",
-  "verified_at": "2026-10-31",
+  "summary": "沒有成文法。憲法法院多次敦促國會立法（最近一次為 T-127/2024）。代孕在實務上存在，外國人亦可參與，但一項禁止並處罰代孕的法案已於 2026 年 11 月 18 日通過四輪審議中的第一輪。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/zh-hant/daiyun-hefa-guojia#dest=co"
  },
  {
@@ -1335,9 +1335,9 @@
   "country_id": "ge",
   "language": "zh-hant",
   "country": "喬治亞（國家）",
-  "status_label": "有限制",
-  "summary": "依《衛生保健法》第 143 條，只允許異性伴侶；同性伴侶與單身者被排除。2023 年與 2024 年曾宣布對外國人關閉代孕的法案，但都沒有成為法律。此說明依據法律實務資料，尚未與議會紀錄核對。",
-  "verified_at": "2026-10-31",
+  "status_label": "禁止",
+  "summary": "已禁止。2026 年 12 月 10 日，國會通過法律全面禁止代孕，不論有償無償，也不論本國人或外國人；據報導，該法當天簽署並生效。先前簽訂的協議可在 2027 年 6 月 1 日前植入胚胎，孩子可在 2028 年 4 月 1 日前登記。組織或協助代孕可處 3 至 6 年徒刑。依據為有關該法的新聞報導。",
+  "verified_at": "2026-12-24",
   "law_page_url": "https://surrogacycost.org/zh-hant/daiyun-hefa-guojia#dest=ge"
  },
  {
@@ -1372,7 +1372,7 @@
   "language": "zh-hant",
   "country": "烏克蘭",
   "status_label": "有限制",
-  "summary": "依《家庭法典》第 123 條，允許有醫療理由的已婚異性夫妻。俄羅斯的全面入侵使交通與醫療照護的連續性面臨嚴重風險。尚待原始來源查核。2026 年 8 月登記的第 15506、15507 號法案（等待一讀）擬把代孕限定為居住滿三年的烏克蘭公民。",
+  "summary": "依《家庭法典》第 123 條，允許有醫療理由的已婚異性夫妻。俄羅斯的全面入侵使交通與醫療照護的連續性面臨嚴重風險。尚待原始來源查核。2026 年 8 月登記的第 15506、15507 號法案（等待一讀）擬把代孕限定為居住滿三年的烏克蘭公民。2026 年 12 月 1 日登記的第 16258、16259 號法案擬要求夫妻至少一方為烏克蘭公民。",
   "verified_at": "2026-10-31",
   "law_page_url": "https://surrogacycost.org/zh-hant/daiyun-hefa-guojia#dest=ua"
  },

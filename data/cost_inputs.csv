@@ -68,15 +68,6 @@ ar,package,legal,Legal fees and parentage order,4000,8000,15000,true,,,2026-10-3
 ar,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
 ar,package,newbornCare,Newborn hospital care,1000,3000,8000,true,,,2026-10-31
 ar,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
-ge,package,package,"Program package (surrogate, clinic, local legal)",45000,58000,75000,false,"Sensible Surrogacy, surrogacy costs by country | Surrogacy Insider, country guides (2026)", | ,2026-10-31
-ge,package,eggDonorFresh,Egg donor (fresh cycle),3000,5000,8000,true,,,2026-10-31
-ge,package,transfer,Embryo transfers and transfer fees,2000,3500,5000,true,,,2026-10-31
-ge,package,ivfCycle,"IVF cycle, medication and embryo testing",4000,7000,10000,true,,,2026-10-31
-ge,package,rematch,Rematch with a new surrogate,3000,5000,8000,true,,,2026-10-31
-ge,package,legal,Legal fees and parentage order,2000,4000,8000,true,,,2026-10-31
-ge,package,travel,International travel and stay,5000,8000,15000,true,,,2026-10-31
-ge,package,newbornCare,Newborn hospital care,1000,2500,6000,true,,,2026-10-31
-ge,package,multiplesFee,Twin pregnancy fee,3000,5000,8000,true,,,2026-10-31
 ca,itemised,surrogateExpenses,Surrogate allowances and expenses,18000,25000,35000,false,"surrogacy.ca, cost of surrogacy in Canada",,2026-10-31
 ca,itemised,screening,Surrogate medical and psychological screening,2000,3000,5000,true,,,2026-10-31
 ca,itemised,legal,Legal fees and parentage order,5000,8000,12000,true,,,2026-10-31
