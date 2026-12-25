@@ -7,13 +7,13 @@
   "status": "in-force",
   "effect": "closes",
   "title": "Georgia bans all surrogacy",
-  "summary": "Parliament banned paid and unpaid surrogacy for citizens and foreigners. The law was reported signed and in force the same day. Organising or arranging surrogacy carries 3 to 6 years in prison, 6 to 8 in aggravated cases; the surrogate is not punished.",
+  "summary": "Parliament banned paid and unpaid surrogacy for citizens and foreigners. The law was signed and published the same day and took effect on publication. Organising or arranging surrogacy carries 3 to 6 years in prison, 6 to 8 in aggravated cases; the surrogate is not punished.",
   "affects": "Everyone, including parents from abroad",
-  "deadline": "Agreements made before the ban: embryo transfer until 1 June 2027, registration of the child until 1 April 2028.",
-  "confidence": "secondary",
+  "deadline": "Agreements made before the ban: embryo transfer before 1 June 2027; registration of the child until 1 April 2028 (as reported). Embryos created before the ban may be moved to another country for surrogacy before 1 June 2027.",
+  "confidence": "primary",
   "checked_at": "2026-12-24",
-  "source_labels": "Civil.ge, 10 December 2026 | JAMnews, 22 December 2026 (signature and entry into force)",
-  "source_urls": "https://civil.ge/archives/763637 | https://jam-news.net/georgia-is-no-longer-surrogacy-hub-what-happens-after-ban/",
+  "source_labels": "Legislative Herald of Georgia, Criminal Code amendment of 10 December 2026 (in Georgian) | Civil.ge, 10 December 2026 (scope and registration date)",
+  "source_urls": "https://matsne.gov.ge/ka/document/view/7065175 | https://civil.ge/archives/763637",
   "page_url": "https://surrogacycost.org/surrogacy-law-changes#2026-12-10-ge"
  },
  {

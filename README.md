@@ -158,7 +158,8 @@ laws = pd.read_csv("https://raw.githubusercontent.com/blowxian/surrogacy-laws-co
 | `source_labels`, `source_urls` | string | ` \| `-separated, same order |
 | `page_url` | url | the entry on surrogacycost.org |
 
-The Georgia entry is `secondary`: it relies on Civil.ge and JAMnews, not on the gazette text.
+The Georgia entry is `primary` for the criminal-law text (Matsne 7065175, in Georgian). The 1 April
+2028 birth-registration date in it comes from Civil.ge reporting.
 The record is not a complete history of surrogacy law.
 
 ### `us_state_laws`

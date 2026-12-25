@@ -111,13 +111,13 @@
   "non_medical_sex_selection": "unregulated",
   "pending_change": false,
   "has_cost_model": false,
-  "confidence": "secondary",
+  "confidence": "primary",
   "verified_at": "2026-12-24",
   "summary": "Banned. On 10 December 2026 parliament adopted a total ban on surrogacy, paid and unpaid, for citizens and foreigners; it was reported signed and in force the same day. Under agreements made earlier, an embryo can be transferred until 1 June 2027 and the child registered until 1 April 2028. Organising or facilitating surrogacy is punishable by three to six years in prison. Based on press reports of the law.",
   "law_page_url": "https://surrogacycost.org/where-is-surrogacy-legal#dest=ge",
   "cost_page_url": "https://surrogacycost.org/surrogacy-in-georgia-country",
-  "source_labels": "Civil.ge, Georgian Parliament adopts blanket ban on surrogacy (2026-12-10) | JAMnews 2026 on the signed law and what happens next",
-  "source_urls": "https://civil.ge/archives/763637 | https://jam-news.net/georgia-is-no-longer-surrogacy-hub-what-happens-after-ban/"
+  "source_labels": "Legislative Herald of Georgia, Criminal Code art. 143-4, amendment of 2026-12-10 | Civil.ge, Georgian Parliament adopts blanket ban on surrogacy (2026-12-10) | JAMnews 2026 on the signed law and what happens next",
+  "source_urls": "https://matsne.gov.ge/ka/document/view/7065175 | https://civil.ge/archives/763637 | https://jam-news.net/georgia-is-no-longer-surrogacy-hub-what-happens-after-ban/"
  },
  {
   "country_id": "ca",

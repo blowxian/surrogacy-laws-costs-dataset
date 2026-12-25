@@ -3,8 +3,8 @@
 ## 1.1.0 — RELEASE_ISO
 
 - New table `law_changes` (17): dated law changes, court rulings, orders, bills and official reports.
-- Georgia: `restricted` → `prohibited` after the ban of 10 December 2026 (based on Civil.ge and
-  JAMnews; gazette text not read). Its cost model is withdrawn: `cost_estimates` 8 → 7 rows,
+- Georgia: `restricted` → `prohibited` after the ban of 10 December 2026 (Criminal Code amendment read in
+  the official gazette, Matsne 7065175; the 2028 registration date is from Civil.ge). Its cost model is withdrawn: `cost_estimates` 8 → 7 rows,
   `cost_inputs` 99 → 90.
 - Colombia: a bill to ban surrogacy passed the first of four debates on 18 November 2026.
 - Ukraine: bills 16258 and 16259 added. Florida: Ch. 2026-66 added.
